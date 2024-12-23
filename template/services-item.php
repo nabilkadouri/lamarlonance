@@ -4,7 +4,11 @@
     data-aos-easing="ease-out-cubic"
     data-aos-duration="1000">
     <!-- Card -->
+     
     <div class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col items-center group transition-all duration-300 hover:shadow-lg hover:scale-125">
+    <a href="prestation.php?id=<?php echo $item['id_services']; ?>"
+    class="no-underline text-gray-800 hover:text-titre transition-colors duration-300">
+                    
         <!-- Image -->
         <div class="w-full h-48 overflow-hidden relative">
             <img
@@ -16,13 +20,10 @@
         </div>
         <!-- Card Body -->
         <div class="p-4 text-center flex-1 flex flex-col justify-between">
-            <h3 class="text-lg font-bold text-gray-800 flex-grow">
-                <a
-                    href="prestation.php?id=<?php echo $item['id_services']; ?>"
-                    class="no-underline text-gray-800 hover:text-titre transition-colors duration-300">
-                    <?php echo $item['title_services']; ?>
-                </a>
+            <h3 class="text-lg font-bold text-gray-800 flex-grow"> 
+            <?php echo $item['title_services']; ?>     
             </h3>
+            </a>
         </div>
     </div>
 </div>
