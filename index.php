@@ -99,3 +99,6 @@ require_once __DIR__ . '/classes/Service.php';
         </div>
     </section>
 </main>
+<?php
+require_once __DIR__ . '/layout/footer.php';
+?>
